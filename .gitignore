@@ -1,7 +1,10 @@
-.DS_Store
 .env
-/node_modules/
-
-# React Router
-/.react-router/
-/build/
+.env.*
+node_modules/
+build/
+.react-router/
+generated/
+.DS_Store
+concierge/candidates/
+dist/
+!.env.example
